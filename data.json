@@ -1,14 +1,14 @@
 {
-  "updated": "2026-11-28 07:57 UTC",
+  "updated": "2026-11-28 20:13 UTC",
   "strategy_version": "Swing Scanner V2 - EMA20/EMA50 LONG/SHORT",
   "universe_count": 261,
   "scanned_count": 256,
   "data_error_count": 5,
   "long_candidate_count": 80,
   "short_candidate_count": 34,
-  "long_confirmed_count": 34,
+  "long_confirmed_count": 35,
   "short_confirmed_count": 16,
-  "qualifying_count": 50,
+  "qualifying_count": 51,
   "long_candidates": [
     {
       "ticker": "AEP",
@@ -119,7 +119,7 @@
       "failed_conditions": [],
       "trend_alignment": true,
       "h4_reclaimed_ema20": true,
-      "ema20_distance_h4_pct": 4.152
+      "ema20_distance_h4_pct": 4.154
     },
     {
       "ticker": "MDLZ",
@@ -285,7 +285,7 @@
       "ema20_weekly": 44.69,
       "ema50_weekly": 44.44,
       "ema20_h4": 46.17,
-      "ema50_h4": 45.51,
+      "ema50_h4": 45.52,
       "h4_close": 46.69,
       "h4_invalidated": false,
       "pullback": true,
@@ -304,7 +304,7 @@
       "failed_conditions": [],
       "trend_alignment": true,
       "h4_reclaimed_ema20": true,
-      "ema20_distance_h4_pct": 1.118
+      "ema20_distance_h4_pct": 1.117
     },
     {
       "ticker": "WEC",
@@ -378,7 +378,7 @@
       "failed_conditions": [],
       "trend_alignment": true,
       "h4_reclaimed_ema20": true,
-      "ema20_distance_h4_pct": 3.462
+      "ema20_distance_h4_pct": 3.459
     },
     {
       "ticker": "FAST",
@@ -661,7 +661,7 @@
       "pullback": true,
       "near_ema20_h4": true,
       "near_ema50_h4": true,
-      "pullback_atr": 1.53,
+      "pullback_atr": 1.52,
       "bounce_confirmed": true,
       "extended": false,
       "pullback_points": 8,
@@ -674,7 +674,7 @@
       "failed_conditions": [],
       "trend_alignment": true,
       "h4_reclaimed_ema20": true,
-      "ema20_distance_h4_pct": 0.89
+      "ema20_distance_h4_pct": 0.891
     },
     {
       "ticker": "CME",
@@ -876,7 +876,7 @@
       "ema50": 246.89,
       "ema20_weekly": 245.61,
       "ema50_weekly": 241.36,
-      "ema20_h4": 249.74,
+      "ema20_h4": 249.73,
       "ema50_h4": 250.04,
       "h4_close": 253.24,
       "h4_invalidated": false,
@@ -896,7 +896,7 @@
       "failed_conditions": [],
       "trend_alignment": true,
       "h4_reclaimed_ema20": true,
-      "ema20_distance_h4_pct": 1.382
+      "ema20_distance_h4_pct": 1.385
     },
     {
       "ticker": "ABNB",
@@ -987,7 +987,7 @@
       "ema50": 237.59,
       "ema20_weekly": 230.81,
       "ema50_weekly": 223.14,
-      "ema20_h4": 250.89,
+      "ema20_h4": 250.88,
       "ema50_h4": 245.63,
       "h4_close": 254.21,
       "h4_invalidated": false,
@@ -1082,6 +1082,43 @@
       "trend_alignment": true,
       "h4_reclaimed_ema20": true,
       "ema20_distance_h4_pct": 0.906
+    },
+    {
+      "ticker": "MO",
+      "sector": "Consumer Staples",
+      "direction": "LONG",
+      "data_ok": true,
+      "score": 68,
+      "qualifies": true,
+      "status": "Confirmed setup",
+      "weekly": "Above EMA20/EMA50",
+      "daily": "Above EMA20/EMA50",
+      "close": 76.89,
+      "ema20": 75.86,
+      "ema50": 73.99,
+      "ema20_weekly": 72.32,
+      "ema50_weekly": 67.84,
+      "ema20_h4": 76.03,
+      "ema50_h4": 75.63,
+      "h4_close": 76.75,
+      "h4_invalidated": false,
+      "pullback": true,
+      "near_ema20_h4": true,
+      "near_ema50_h4": true,
+      "pullback_atr": 2.76,
+      "bounce_confirmed": true,
+      "extended": false,
+      "pullback_points": 3,
+      "bounce_points": 7,
+      "extension_points": 13,
+      "bounce_body_atr": 0.02,
+      "daily_extension_atr": 0.63,
+      "return_60d_pct": 12.3,
+      "directional_return_60d_pct": 12.3,
+      "failed_conditions": [],
+      "trend_alignment": true,
+      "h4_reclaimed_ema20": true,
+      "ema20_distance_h4_pct": 0.94
     },
     {
       "ticker": "WAB",
@@ -1229,7 +1266,7 @@
       "failed_conditions": [],
       "trend_alignment": true,
       "h4_reclaimed_ema20": true,
-      "ema20_distance_h4_pct": 1.515
+      "ema20_distance_h4_pct": 1.516
     },
     {
       "ticker": "LIN",
@@ -1425,8 +1462,8 @@
       "ema20_distance_h4_pct": 1.586
     },
     {
-      "ticker": "VZ",
-      "sector": "Communication",
+      "ticker": "PGR",
+      "sector": "Financials",
       "direction": "LONG",
       "data_ok": true,
       "score": 71,
@@ -1434,73 +1471,34 @@
       "status": "Pullback waiting",
       "weekly": "Above EMA20/EMA50",
       "daily": "Above EMA20/EMA50",
-      "close": 47.54,
-      "ema20": 46.22,
-      "ema50": 45.92,
-      "ema20_weekly": 45.92,
-      "ema50_weekly": 44.69,
-      "ema20_h4": 46.77,
-      "ema50_h4": 46.19,
-      "h4_close": 47.67,
+      "close": 239.14,
+      "ema20": 232.18,
+      "ema50": 226.31,
+      "ema20_weekly": 222.02,
+      "ema50_weekly": 218.1,
+      "ema20_h4": 234.81,
+      "ema50_h4": 231.14,
+      "h4_close": 239.59,
       "h4_invalidated": false,
       "pullback": true,
       "near_ema20_h4": true,
       "near_ema50_h4": true,
-      "pullback_atr": 0.67,
+      "pullback_atr": 1.0,
       "bounce_confirmed": false,
       "extended": false,
       "pullback_points": 17,
       "bounce_points": 0,
       "extension_points": 9,
       "bounce_body_atr": 0.08,
-      "daily_extension_atr": 1.43,
-      "return_60d_pct": -3.87,
-      "directional_return_60d_pct": -3.87,
+      "daily_extension_atr": 1.42,
+      "return_60d_pct": 8.07,
+      "directional_return_60d_pct": 8.07,
       "failed_conditions": [
         "H4: korekta byla, ale ostatnia zamknieta swieca nie potwierdzila odbicia przez EMA20"
       ],
       "trend_alignment": true,
       "h4_reclaimed_ema20": false,
-      "ema20_distance_h4_pct": 1.906
-    },
-    {
-      "ticker": "JNJ",
-      "sector": "Healthcare",
-      "direction": "LONG",
-      "data_ok": true,
-      "score": 68,
-      "qualifies": false,
-      "status": "Pullback waiting",
-      "weekly": "Above EMA20/EMA50",
-      "daily": "Above EMA20/EMA50",
-      "close": 275.51,
-      "ema20": 272.8,
-      "ema50": 268.51,
-      "ema20_weekly": 263.23,
-      "ema50_weekly": 242.25,
-      "ema20_h4": 275.03,
-      "ema50_h4": 273.43,
-      "h4_close": 276.24,
-      "h4_invalidated": false,
-      "pullback": true,
-      "near_ema20_h4": true,
-      "near_ema50_h4": true,
-      "pullback_atr": 1.8,
-      "bounce_confirmed": false,
-      "extended": false,
-      "pullback_points": 8,
-      "bounce_points": 0,
-      "extension_points": 15,
-      "bounce_body_atr": 0.05,
-      "daily_extension_atr": 0.45,
-      "return_60d_pct": 0.61,
-      "directional_return_60d_pct": 0.61,
-      "failed_conditions": [
-        "H4: korekta byla, ale ostatnia zamknieta swieca nie potwierdzila odbicia przez EMA20"
-      ],
-      "trend_alignment": true,
-      "h4_reclaimed_ema20": false,
-      "ema20_distance_h4_pct": 0.438
+      "ema20_distance_h4_pct": 1.995
     }
   ],
   "short_candidates": [
@@ -1557,7 +1555,7 @@
       "ema20_weekly": 166.41,
       "ema50_weekly": 177.15,
       "ema20_h4": 151.22,
-      "ema50_h4": 155.09,
+      "ema50_h4": 155.08,
       "h4_close": 150.49,
       "h4_invalidated": false,
       "pullback": true,
@@ -1576,7 +1574,7 @@
       "failed_conditions": [],
       "trend_alignment": true,
       "h4_reclaimed_ema20": true,
-      "ema20_distance_h4_pct": 0.483
+      "ema20_distance_h4_pct": 0.482
     },
     {
       "ticker": "BWXT",
@@ -1650,7 +1648,7 @@
       "failed_conditions": [],
       "trend_alignment": true,
       "h4_reclaimed_ema20": true,
-      "ema20_distance_h4_pct": 0.261
+      "ema20_distance_h4_pct": 0.26
     },
     {
       "ticker": "VST",
@@ -1711,7 +1709,7 @@
       "pullback": true,
       "near_ema20_h4": true,
       "near_ema50_h4": false,
-      "pullback_atr": 0.23,
+      "pullback_atr": 0.21,
       "bounce_confirmed": true,
       "extended": false,
       "pullback_points": 20,
@@ -1946,7 +1944,7 @@
       "failed_conditions": [],
       "trend_alignment": true,
       "h4_reclaimed_ema20": true,
-      "ema20_distance_h4_pct": 3.035
+      "ema20_distance_h4_pct": 3.036
     },
     {
       "ticker": "ALB",
@@ -2038,7 +2036,7 @@
       "ema20_weekly": 134.09,
       "ema50_weekly": 154.66,
       "ema20_h4": 111.38,
-      "ema50_h4": 118.88,
+      "ema50_h4": 118.89,
       "h4_close": 106.51,
       "h4_invalidated": false,
       "pullback": true,
@@ -2057,7 +2055,7 @@
       "failed_conditions": [],
       "trend_alignment": true,
       "h4_reclaimed_ema20": true,
-      "ema20_distance_h4_pct": 4.57
+      "ema20_distance_h4_pct": 4.572
     },
     {
       "ticker": "TE",
@@ -2094,7 +2092,7 @@
       "failed_conditions": [],
       "trend_alignment": true,
       "h4_reclaimed_ema20": true,
-      "ema20_distance_h4_pct": 6.62
+      "ema20_distance_h4_pct": 6.618
     },
     {
       "ticker": "ON",
@@ -2111,7 +2109,7 @@
       "ema50": 71.81,
       "ema20_weekly": 74.86,
       "ema50_weekly": 75.19,
-      "ema20_h4": 65.44,
+      "ema20_h4": 65.45,
       "ema50_h4": 68.47,
       "h4_close": 66.33,
       "h4_invalidated": false,
@@ -2133,7 +2131,7 @@
       ],
       "trend_alignment": true,
       "h4_reclaimed_ema20": false,
-      "ema20_distance_h4_pct": 1.335
+      "ema20_distance_h4_pct": 1.334
     },
     {
       "ticker": "CMC",
@@ -2250,7 +2248,7 @@
       ],
       "trend_alignment": true,
       "h4_reclaimed_ema20": false,
-      "ema20_distance_h4_pct": 1.467
+      "ema20_distance_h4_pct": 1.468
     },
     {
       "ticker": "AVGO",
@@ -2267,9 +2265,9 @@
       "ema50": 338.25,
       "ema20_weekly": 344.4,
       "ema50_weekly": 346.3,
-      "ema20_h4": 318.44,
-      "ema50_h4": 327.84,
-      "h4_close": 312.33,
+      "ema20_h4": 318.43,
+      "ema50_h4": 327.83,
+      "h4_close": 312.24,
       "h4_invalidated": false,
       "pullback": true,
       "near_ema20_h4": true,
@@ -2289,7 +2287,7 @@
       ],
       "trend_alignment": true,
       "h4_reclaimed_ema20": false,
-      "ema20_distance_h4_pct": 1.956
+      "ema20_distance_h4_pct": 1.981
     },
     {
       "ticker": "BKR",
@@ -2367,7 +2365,7 @@
       ],
       "trend_alignment": true,
       "h4_reclaimed_ema20": false,
-      "ema20_distance_h4_pct": 1.342
+      "ema20_distance_h4_pct": 1.343
     },
     {
       "ticker": "CAT",
@@ -2469,7 +2467,7 @@
       "pullback": true,
       "near_ema20_h4": true,
       "near_ema50_h4": true,
-      "pullback_atr": 0.91,
+      "pullback_atr": 0.92,
       "bounce_confirmed": false,
       "extended": false,
       "pullback_points": 17,
@@ -2484,7 +2482,7 @@
       ],
       "trend_alignment": true,
       "h4_reclaimed_ema20": false,
-      "ema20_distance_h4_pct": 1.384
+      "ema20_distance_h4_pct": 1.39
     },
     {
       "ticker": "UBER",
@@ -2592,7 +2590,7 @@
       "pullback_points": 17,
       "bounce_points": 0,
       "extension_points": 15,
-      "bounce_body_atr": 0.01,
+      "bounce_body_atr": 0.04,
       "daily_extension_atr": 0.34,
       "return_60d_pct": -25.79,
       "directional_return_60d_pct": 25.79,
@@ -2601,7 +2599,7 @@
       ],
       "trend_alignment": true,
       "h4_reclaimed_ema20": false,
-      "ema20_distance_h4_pct": 0.975
+      "ema20_distance_h4_pct": 0.976
     },
     {
       "ticker": "CEG",
@@ -2640,7 +2638,7 @@
       ],
       "trend_alignment": true,
       "h4_reclaimed_ema20": false,
-      "ema20_distance_h4_pct": 5.053
+      "ema20_distance_h4_pct": 5.052
     },
     {
       "ticker": "SMCI",
@@ -2759,7 +2757,7 @@
       ],
       "trend_alignment": true,
       "h4_reclaimed_ema20": true,
-      "ema20_distance_h4_pct": 5.636
+      "ema20_distance_h4_pct": 5.637
     },
     {
       "ticker": "INTU",
@@ -2913,7 +2911,7 @@
       "failed_conditions": [],
       "trend_alignment": true,
       "h4_reclaimed_ema20": true,
-      "ema20_distance_h4_pct": 4.152
+      "ema20_distance_h4_pct": 4.154
     },
     {
       "ticker": "MDLZ",
@@ -3079,7 +3077,7 @@
       "ema20_weekly": 44.69,
       "ema50_weekly": 44.44,
       "ema20_h4": 46.17,
-      "ema50_h4": 45.51,
+      "ema50_h4": 45.52,
       "h4_close": 46.69,
       "h4_invalidated": false,
       "pullback": true,
@@ -3098,7 +3096,7 @@
       "failed_conditions": [],
       "trend_alignment": true,
       "h4_reclaimed_ema20": true,
-      "ema20_distance_h4_pct": 1.118
+      "ema20_distance_h4_pct": 1.117
     },
     {
       "ticker": "WEC",
@@ -3172,7 +3170,7 @@
       "failed_conditions": [],
       "trend_alignment": true,
       "h4_reclaimed_ema20": true,
-      "ema20_distance_h4_pct": 3.462
+      "ema20_distance_h4_pct": 3.459
     },
     {
       "ticker": "FAST",
@@ -3455,7 +3453,7 @@
       "pullback": true,
       "near_ema20_h4": true,
       "near_ema50_h4": true,
-      "pullback_atr": 1.53,
+      "pullback_atr": 1.52,
       "bounce_confirmed": true,
       "extended": false,
       "pullback_points": 8,
@@ -3468,7 +3466,7 @@
       "failed_conditions": [],
       "trend_alignment": true,
       "h4_reclaimed_ema20": true,
-      "ema20_distance_h4_pct": 0.89
+      "ema20_distance_h4_pct": 0.891
     },
     {
       "ticker": "CME",
@@ -3670,7 +3668,7 @@
       "ema50": 246.89,
       "ema20_weekly": 245.61,
       "ema50_weekly": 241.36,
-      "ema20_h4": 249.74,
+      "ema20_h4": 249.73,
       "ema50_h4": 250.04,
       "h4_close": 253.24,
       "h4_invalidated": false,
@@ -3690,7 +3688,7 @@
       "failed_conditions": [],
       "trend_alignment": true,
       "h4_reclaimed_ema20": true,
-      "ema20_distance_h4_pct": 1.382
+      "ema20_distance_h4_pct": 1.385
     },
     {
       "ticker": "ABNB",
@@ -3781,7 +3779,7 @@
       "ema50": 237.59,
       "ema20_weekly": 230.81,
       "ema50_weekly": 223.14,
-      "ema20_h4": 250.89,
+      "ema20_h4": 250.88,
       "ema50_h4": 245.63,
       "h4_close": 254.21,
       "h4_invalidated": false,
@@ -3878,8 +3876,8 @@
       "ema20_distance_h4_pct": 0.906
     },
     {
-      "ticker": "WAB",
-      "sector": "Industrials",
+      "ticker": "MO",
+      "sector": "Consumer Staples",
       "direction": "LONG",
       "data_ok": true,
       "score": 68,
@@ -3887,32 +3885,32 @@
       "status": "Confirmed setup",
       "weekly": "Above EMA20/EMA50",
       "daily": "Above EMA20/EMA50",
-      "close": 296.15,
-      "ema20": 287.69,
-      "ema50": 286.74,
-      "ema20_weekly": 281.44,
-      "ema50_weekly": 263.89,
-      "ema20_h4": 287.16,
-      "ema50_h4": 287.64,
-      "h4_close": 294.98,
+      "close": 76.89,
+      "ema20": 75.86,
+      "ema50": 73.99,
+      "ema20_weekly": 72.32,
+      "ema50_weekly": 67.84,
+      "ema20_h4": 76.03,
+      "ema50_h4": 75.63,
+      "h4_close": 76.75,
       "h4_invalidated": false,
       "pullback": true,
       "near_ema20_h4": true,
       "near_ema50_h4": true,
-      "pullback_atr": 3.59,
+      "pullback_atr": 2.76,
       "bounce_confirmed": true,
       "extended": false,
       "pullback_points": 3,
       "bounce_points": 7,
       "extension_points": 13,
       "bounce_body_atr": 0.02,
-      "daily_extension_atr": 0.83,
-      "return_60d_pct": 5.95,
-      "directional_return_60d_pct": 5.95,
+      "daily_extension_atr": 0.63,
+      "return_60d_pct": 12.3,
+      "directional_return_60d_pct": 12.3,
       "failed_conditions": [],
       "trend_alignment": true,
       "h4_reclaimed_ema20": true,
-      "ema20_distance_h4_pct": 2.648
+      "ema20_distance_h4_pct": 0.94
     }
   ],
   "short_setups": [
@@ -3969,7 +3967,7 @@
       "ema20_weekly": 166.41,
       "ema50_weekly": 177.15,
       "ema20_h4": 151.22,
-      "ema50_h4": 155.09,
+      "ema50_h4": 155.08,
       "h4_close": 150.49,
       "h4_invalidated": false,
       "pullback": true,
@@ -3988,7 +3986,7 @@
       "failed_conditions": [],
       "trend_alignment": true,
       "h4_reclaimed_ema20": true,
-      "ema20_distance_h4_pct": 0.483
+      "ema20_distance_h4_pct": 0.482
     },
     {
       "ticker": "BWXT",
@@ -4062,7 +4060,7 @@
       "failed_conditions": [],
       "trend_alignment": true,
       "h4_reclaimed_ema20": true,
-      "ema20_distance_h4_pct": 0.261
+      "ema20_distance_h4_pct": 0.26
     },
     {
       "ticker": "VST",
@@ -4123,7 +4121,7 @@
       "pullback": true,
       "near_ema20_h4": true,
       "near_ema50_h4": false,
-      "pullback_atr": 0.23,
+      "pullback_atr": 0.21,
       "bounce_confirmed": true,
       "extended": false,
       "pullback_points": 20,
@@ -4358,7 +4356,7 @@
       "failed_conditions": [],
       "trend_alignment": true,
       "h4_reclaimed_ema20": true,
-      "ema20_distance_h4_pct": 3.035
+      "ema20_distance_h4_pct": 3.036
     },
     {
       "ticker": "ALB",
@@ -4450,7 +4448,7 @@
       "ema20_weekly": 134.09,
       "ema50_weekly": 154.66,
       "ema20_h4": 111.38,
-      "ema50_h4": 118.88,
+      "ema50_h4": 118.89,
       "h4_close": 106.51,
       "h4_invalidated": false,
       "pullback": true,
@@ -4469,7 +4467,7 @@
       "failed_conditions": [],
       "trend_alignment": true,
       "h4_reclaimed_ema20": true,
-      "ema20_distance_h4_pct": 4.57
+      "ema20_distance_h4_pct": 4.572
     },
     {
       "ticker": "TE",
@@ -4506,7 +4504,7 @@
       "failed_conditions": [],
       "trend_alignment": true,
       "h4_reclaimed_ema20": true,
-      "ema20_distance_h4_pct": 6.62
+      "ema20_distance_h4_pct": 6.618
     }
   ],
   "setups": [
@@ -4600,7 +4598,7 @@
       "ema20_weekly": 166.41,
       "ema50_weekly": 177.15,
       "ema20_h4": 151.22,
-      "ema50_h4": 155.09,
+      "ema50_h4": 155.08,
       "h4_close": 150.49,
       "h4_invalidated": false,
       "pullback": true,
@@ -4619,7 +4617,7 @@
       "failed_conditions": [],
       "trend_alignment": true,
       "h4_reclaimed_ema20": true,
-      "ema20_distance_h4_pct": 0.483
+      "ema20_distance_h4_pct": 0.482
     },
     {
       "ticker": "BWXT",
@@ -4693,7 +4691,7 @@
       "failed_conditions": [],
       "trend_alignment": true,
       "h4_reclaimed_ema20": true,
-      "ema20_distance_h4_pct": 0.261
+      "ema20_distance_h4_pct": 0.26
     },
     {
       "ticker": "VST",
@@ -4754,7 +4752,7 @@
       "pullback": true,
       "near_ema20_h4": true,
       "near_ema50_h4": false,
-      "pullback_atr": 0.23,
+      "pullback_atr": 0.21,
       "bounce_confirmed": true,
       "extended": false,
       "pullback_points": 20,
@@ -4989,7 +4987,7 @@
       "failed_conditions": [],
       "trend_alignment": true,
       "h4_reclaimed_ema20": true,
-      "ema20_distance_h4_pct": 3.035
+      "ema20_distance_h4_pct": 3.036
     },
     {
       "ticker": "ALB",
@@ -5137,7 +5135,7 @@
       "failed_conditions": [],
       "trend_alignment": true,
       "h4_reclaimed_ema20": true,
-      "ema20_distance_h4_pct": 4.152
+      "ema20_distance_h4_pct": 4.154
     },
     {
       "ticker": "MDLZ",
@@ -5303,7 +5301,7 @@
       "ema20_weekly": 134.09,
       "ema50_weekly": 154.66,
       "ema20_h4": 111.38,
-      "ema50_h4": 118.88,
+      "ema50_h4": 118.89,
       "h4_close": 106.51,
       "h4_invalidated": false,
       "pullback": true,
@@ -5322,7 +5320,7 @@
       "failed_conditions": [],
       "trend_alignment": true,
       "h4_reclaimed_ema20": true,
-      "ema20_distance_h4_pct": 4.57
+      "ema20_distance_h4_pct": 4.572
     },
     {
       "ticker": "EXC",
@@ -5340,7 +5338,7 @@
       "ema20_weekly": 44.69,
       "ema50_weekly": 44.44,
       "ema20_h4": 46.17,
-      "ema50_h4": 45.51,
+      "ema50_h4": 45.52,
       "h4_close": 46.69,
       "h4_invalidated": false,
       "pullback": true,
@@ -5359,7 +5357,7 @@
       "failed_conditions": [],
       "trend_alignment": true,
       "h4_reclaimed_ema20": true,
-      "ema20_distance_h4_pct": 1.118
+      "ema20_distance_h4_pct": 1.117
     },
     {
       "ticker": "WEC",
@@ -5433,7 +5431,7 @@
       "failed_conditions": [],
       "trend_alignment": true,
       "h4_reclaimed_ema20": true,
-      "ema20_distance_h4_pct": 6.62
+      "ema20_distance_h4_pct": 6.618
     },
     {
       "ticker": "KHC",
@@ -5470,7 +5468,7 @@
       "failed_conditions": [],
       "trend_alignment": true,
       "h4_reclaimed_ema20": true,
-      "ema20_distance_h4_pct": 3.462
+      "ema20_distance_h4_pct": 3.459
     },
     {
       "ticker": "FAST",
@@ -5756,7 +5754,7 @@
       "ema20_weekly": 166.41,
       "ema50_weekly": 177.15,
       "ema20_h4": 151.22,
-      "ema50_h4": 155.09,
+      "ema50_h4": 155.08,
       "return_60d_pct": -24.47,
       "long_status": "Trend invalidated",
       "short_status": "Confirmed setup",
@@ -6141,7 +6139,7 @@
       "ema50": 71.81,
       "ema20_weekly": 74.86,
       "ema50_weekly": 75.19,
-      "ema20_h4": 65.44,
+      "ema20_h4": 65.45,
       "ema50_h4": 68.47,
       "return_60d_pct": -8.43,
       "long_status": "Trend invalidated",
@@ -6265,8 +6263,8 @@
       "ema50": 338.25,
       "ema20_weekly": 344.4,
       "ema50_weekly": 346.3,
-      "ema20_h4": 318.44,
-      "ema50_h4": 327.84,
+      "ema20_h4": 318.43,
+      "ema50_h4": 327.83,
       "return_60d_pct": -14.79,
       "long_status": "Trend invalidated",
       "short_status": "Pullback waiting",
@@ -6292,7 +6290,7 @@
       "ema20_weekly": 134.09,
       "ema50_weekly": 154.66,
       "ema20_h4": 111.38,
-      "ema50_h4": 118.88,
+      "ema50_h4": 118.89,
       "return_60d_pct": -26.23,
       "long_status": "Trend invalidated",
       "short_status": "Confirmed setup",
@@ -6468,7 +6466,7 @@
       "ema20_weekly": 44.69,
       "ema50_weekly": 44.44,
       "ema20_h4": 46.17,
-      "ema50_h4": 45.51,
+      "ema50_h4": 45.52,
       "return_60d_pct": 7.13,
       "long_status": "Confirmed setup",
       "short_status": "Trend invalidated",
@@ -6624,7 +6622,7 @@
       "return_60d_pct": -25.79,
       "long_status": "Trend invalidated",
       "short_status": "Pullback waiting",
-      "long_score": 3,
+      "long_score": 10,
       "short_score": 77,
       "long_failed_conditions": [
         "W1: cena nie jest po wlasciwej stronie EMA20 i EMA50",
@@ -7233,6 +7231,32 @@
       ]
     },
     {
+      "ticker": "PGR",
+      "sector": "Financials",
+      "data_ok": true,
+      "close": 239.14,
+      "ema20": 232.18,
+      "ema50": 226.31,
+      "ema20_weekly": 222.02,
+      "ema50_weekly": 218.1,
+      "ema20_h4": 234.81,
+      "ema50_h4": 231.14,
+      "return_60d_pct": 8.07,
+      "long_status": "Pullback waiting",
+      "short_status": "Trend invalidated",
+      "long_score": 71,
+      "short_score": 8,
+      "long_failed_conditions": [
+        "H4: korekta byla, ale ostatnia zamknieta swieca nie potwierdzila odbicia przez EMA20"
+      ],
+      "short_failed_conditions": [
+        "W1: cena nie jest po wlasciwej stronie EMA20 i EMA50",
+        "D1: cena nie jest po wlasciwej stronie EMA20 i EMA50",
+        "H4: zamkniecie po niewlasciwej stronie EMA50",
+        "Ponizej progu punktowego 60"
+      ]
+    },
+    {
       "ticker": "ALL",
       "sector": "Financials",
       "data_ok": true,
@@ -7318,8 +7342,8 @@
       "ema50": 353.91,
       "ema20_weekly": 341.78,
       "ema50_weekly": 293.4,
-      "ema20_h4": 347.91,
-      "ema50_h4": 348.86,
+      "ema20_h4": 347.89,
+      "ema50_h4": 348.85,
       "return_60d_pct": 11.65,
       "long_status": "Trend invalidated",
       "short_status": "Trend invalidated",
@@ -7344,7 +7368,7 @@
       "ema50": 246.89,
       "ema20_weekly": 245.61,
       "ema50_weekly": 241.36,
-      "ema20_h4": 249.74,
+      "ema20_h4": 249.73,
       "ema50_h4": 250.04,
       "return_60d_pct": 11.3,
       "long_status": "Confirmed setup",
@@ -7700,7 +7724,7 @@
       "ema50": 237.59,
       "ema20_weekly": 230.81,
       "ema50_weekly": 223.14,
-      "ema20_h4": 250.89,
+      "ema20_h4": 250.88,
       "ema50_h4": 245.63,
       "return_60d_pct": 14.18,
       "long_status": "Confirmed setup",
@@ -7776,7 +7800,7 @@
       "ema50": 163.95,
       "ema20_weekly": 168.58,
       "ema50_weekly": 182.71,
-      "ema20_h4": 166.84,
+      "ema20_h4": 166.83,
       "ema50_h4": 164.56,
       "return_60d_pct": -8.5,
       "long_status": "Trend invalidated",
@@ -7786,6 +7810,30 @@
       "long_failed_conditions": [
         "W1: cena nie jest po wlasciwej stronie EMA20 i EMA50"
       ],
+      "short_failed_conditions": [
+        "W1: cena nie jest po wlasciwej stronie EMA20 i EMA50",
+        "D1: cena nie jest po wlasciwej stronie EMA20 i EMA50",
+        "H4: zamkniecie po niewlasciwej stronie EMA50",
+        "Ponizej progu punktowego 60"
+      ]
+    },
+    {
+      "ticker": "MO",
+      "sector": "Consumer Staples",
+      "data_ok": true,
+      "close": 76.89,
+      "ema20": 75.86,
+      "ema50": 73.99,
+      "ema20_weekly": 72.32,
+      "ema50_weekly": 67.84,
+      "ema20_h4": 76.03,
+      "ema50_h4": 75.63,
+      "return_60d_pct": 12.3,
+      "long_status": "Confirmed setup",
+      "short_status": "Trend invalidated",
+      "long_score": 68,
+      "short_score": 17,
+      "long_failed_conditions": [],
       "short_failed_conditions": [
         "W1: cena nie jest po wlasciwej stronie EMA20 i EMA50",
         "D1: cena nie jest po wlasciwej stronie EMA20 i EMA50",
@@ -7884,32 +7932,6 @@
       "long_score": 68,
       "short_score": 13,
       "long_failed_conditions": [],
-      "short_failed_conditions": [
-        "W1: cena nie jest po wlasciwej stronie EMA20 i EMA50",
-        "D1: cena nie jest po wlasciwej stronie EMA20 i EMA50",
-        "H4: zamkniecie po niewlasciwej stronie EMA50",
-        "Ponizej progu punktowego 60"
-      ]
-    },
-    {
-      "ticker": "PGR",
-      "sector": "Financials",
-      "data_ok": true,
-      "close": 239.14,
-      "ema20": 232.18,
-      "ema50": 226.31,
-      "ema20_weekly": 222.02,
-      "ema50_weekly": 218.1,
-      "ema20_h4": 234.81,
-      "ema50_h4": 231.18,
-      "return_60d_pct": 8.07,
-      "long_status": "Pullback waiting",
-      "short_status": "Trend invalidated",
-      "long_score": 67,
-      "short_score": 8,
-      "long_failed_conditions": [
-        "H4: korekta byla, ale ostatnia zamknieta swieca nie potwierdzila odbicia przez EMA20"
-      ],
       "short_failed_conditions": [
         "W1: cena nie jest po wlasciwej stronie EMA20 i EMA50",
         "D1: cena nie jest po wlasciwej stronie EMA20 i EMA50",
@@ -8469,7 +8491,7 @@
       "ema20_weekly": 491.27,
       "ema50_weekly": 466.13,
       "ema20_h4": 501.53,
-      "ema50_h4": 512.69,
+      "ema50_h4": 512.7,
       "return_60d_pct": -0.61,
       "long_status": "Trend invalidated",
       "short_status": "Trend invalidated",
@@ -8522,7 +8544,7 @@
       "ema20_weekly": 322.27,
       "ema50_weekly": 314.2,
       "ema20_h4": 321.29,
-      "ema50_h4": 319.88,
+      "ema50_h4": 319.87,
       "return_60d_pct": -1.54,
       "long_status": "Pullback waiting",
       "short_status": "Trend invalidated",
@@ -8730,7 +8752,7 @@
       "ema50": 159.8,
       "ema20_weekly": 155.85,
       "ema50_weekly": 147.55,
-      "ema20_h4": 159.62,
+      "ema20_h4": 159.61,
       "ema50_h4": 161.31,
       "return_60d_pct": 9.32,
       "long_status": "Pullback waiting",
@@ -9224,32 +9246,6 @@
       ]
     },
     {
-      "ticker": "MO",
-      "sector": "Consumer Staples",
-      "data_ok": true,
-      "close": 76.89,
-      "ema20": 75.86,
-      "ema50": 73.99,
-      "ema20_weekly": 72.32,
-      "ema50_weekly": 67.84,
-      "ema20_h4": 76.03,
-      "ema50_h4": 75.63,
-      "return_60d_pct": 12.3,
-      "long_status": "Pullback waiting",
-      "short_status": "Trend invalidated",
-      "long_score": 61,
-      "short_score": 17,
-      "long_failed_conditions": [
-        "H4: korekta byla, ale ostatnia zamknieta swieca nie potwierdzila odbicia przez EMA20"
-      ],
-      "short_failed_conditions": [
-        "W1: cena nie jest po wlasciwej stronie EMA20 i EMA50",
-        "D1: cena nie jest po wlasciwej stronie EMA20 i EMA50",
-        "H4: zamkniecie po niewlasciwej stronie EMA50",
-        "Ponizej progu punktowego 60"
-      ]
-    },
-    {
       "ticker": "SPGI",
       "sector": "Financials",
       "data_ok": true,
@@ -9390,7 +9386,7 @@
       "ema50": 510.99,
       "ema20_weekly": 492.13,
       "ema50_weekly": 417.41,
-      "ema20_h4": 454.18,
+      "ema20_h4": 454.19,
       "ema50_h4": 489.47,
       "return_60d_pct": -7.12,
       "long_status": "Trend invalidated",
@@ -9446,8 +9442,8 @@
       "ema50": 825.49,
       "ema20_weekly": 833.45,
       "ema50_weekly": 709.95,
-      "ema20_h4": 672.86,
-      "ema50_h4": 752.11,
+      "ema20_h4": 672.82,
+      "ema50_h4": 752.09,
       "return_60d_pct": -32.32,
       "long_status": "Trend invalidated",
       "short_status": "Trend invalidated",
@@ -9641,7 +9637,7 @@
       "ema50": 138.09,
       "ema20_weekly": 138.41,
       "ema50_weekly": 140.37,
-      "ema20_h4": 142.64,
+      "ema20_h4": 142.63,
       "ema50_h4": 140.4,
       "return_60d_pct": 4.0,
       "long_status": "Trend invalidated",
@@ -9968,7 +9964,7 @@
       "ema50": 56.69,
       "ema20_weekly": 55.23,
       "ema50_weekly": 55.2,
-      "ema20_h4": 57.39,
+      "ema20_h4": 57.4,
       "ema50_h4": 57.39,
       "return_60d_pct": 8.44,
       "long_status": "Pullback waiting",
@@ -10076,8 +10072,8 @@
       "ema50": 634.02,
       "ema20_weekly": 676.12,
       "ema50_weekly": 619.57,
-      "ema20_h4": 502.37,
-      "ema50_h4": 556.23,
+      "ema20_h4": 502.38,
+      "ema50_h4": 556.24,
       "return_60d_pct": -36.91,
       "long_status": "Trend invalidated",
       "short_status": "Trend invalidated",
@@ -10326,7 +10322,7 @@
       "ema20_weekly": 252.94,
       "ema50_weekly": 245.25,
       "ema20_h4": 255.21,
-      "ema50_h4": 256.73,
+      "ema50_h4": 256.72,
       "return_60d_pct": -0.34,
       "long_status": "Trend invalidated",
       "short_status": "Trend invalidated",
@@ -11318,7 +11314,7 @@
       "ema50": 254.08,
       "ema20_weekly": 247.71,
       "ema50_weekly": 222.97,
-      "ema20_h4": 250.84,
+      "ema20_h4": 250.85,
       "ema50_h4": 254.08,
       "return_60d_pct": -2.5,
       "long_status": "Trend invalidated",
@@ -11738,7 +11734,7 @@
       "ema50": 211.98,
       "ema20_weekly": 206.95,
       "ema50_weekly": 190.47,
-      "ema20_h4": 211.64,
+      "ema20_h4": 211.65,
       "ema50_h4": 214.62,
       "return_60d_pct": 1.15,
       "long_status": "Trend invalidated",
@@ -11879,7 +11875,7 @@
       "ema20_weekly": 180.14,
       "ema50_weekly": 178.96,
       "ema20_h4": 185.03,
-      "ema50_h4": 185.07,
+      "ema50_h4": 185.08,
       "return_60d_pct": 8.1,
       "long_status": "Trend invalidated",
       "short_status": "Trend invalidated",
@@ -11963,7 +11959,7 @@
       "ema20_weekly": 353.57,
       "ema50_weekly": 295.43,
       "ema20_h4": 339.98,
-      "ema50_h4": 361.44,
+      "ema50_h4": 361.43,
       "return_60d_pct": -9.7,
       "long_status": "Trend invalidated",
       "short_status": "Trend invalidated",
@@ -11990,8 +11986,8 @@
       "ema50": 287.2,
       "ema20_weekly": 283.96,
       "ema50_weekly": 282.98,
-      "ema20_h4": 279.81,
-      "ema50_h4": 286.74,
+      "ema20_h4": 279.8,
+      "ema50_h4": 286.73,
       "return_60d_pct": -3.26,
       "long_status": "Trend invalidated",
       "short_status": "Trend invalidated",
@@ -12242,7 +12238,7 @@
       "ema50": 529.72,
       "ema20_weekly": 515.68,
       "ema50_weekly": 489.9,
-      "ema20_h4": 541.88,
+      "ema20_h4": 541.89,
       "ema50_h4": 537.38,
       "return_60d_pct": -3.98,
       "long_status": "Trend invalidated",
@@ -12471,7 +12467,7 @@
       "ema20_weekly": 120.52,
       "ema50_weekly": 124.38,
       "ema20_h4": 119.01,
-      "ema50_h4": 118.56,
+      "ema50_h4": 118.57,
       "return_60d_pct": -6.6,
       "long_status": "Trend invalidated",
       "short_status": "Trend invalidated",
